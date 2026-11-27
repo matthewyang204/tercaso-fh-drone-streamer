@@ -5,6 +5,11 @@ Tercaso Fly app. It logs into the FH service, opens a real-time video preview,
 parses the FH stream frames, and sends the encoded H.264 data to `ffplay` or a
 browser.
 
+# Requirements
+- Python 3.6+ (on Windows, replace the `python3` command with `python` because the interpreter is named `python.exe` instead of `python3.exe`)
+- FFmpeg
+- Pip packages: `python3 -m pip install -r requirements.txt`
+
 ## Run
 
 Connect your computer to the drone's Wi-Fi, install Python 3 and FFmpeg, then:
