@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+#!/usr/bin/env python3
 """View or capture FPV video from the Tercaso FH family over Wi-Fi."""
 
 from __future__ import annotations
