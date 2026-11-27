@@ -64,3 +64,6 @@ needs a live FH drone session to validate the inferred command fields and
 firmware-specific variations; if the login or preview command is rejected,
 capture the app's traffic for that firmware and compare it with the packet
 builder in `fh_protocol.py`.
+
+## License
+This project is licensed under the MIT License. See [LICENSE](LICENSE) for details.
