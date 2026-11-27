@@ -1,6 +1,6 @@
 # Tercaso FH FPV client
 
-This is a native-free Python implementation of the FH camera path used by the
+This is a Python implementation of the FH camera path used by the
 Tercaso Fly app. It logs into the FH service, opens a real-time video preview,
 parses the FH stream frames, and sends the encoded H.264 data to `ffplay` or a
 browser.
