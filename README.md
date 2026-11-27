@@ -12,10 +12,9 @@ browser.
 
 ## Run
 
-Connect your computer to the drone's Wi-Fi, install Python 3 and FFmpeg, then:
+Connect your computer to the drone's Wi-Fi, then:
 
 ```sh
-python3 -m pip install pycryptodome
 python3 fh_main.py --drone-ip 172.19.10.1
 ```
 
@@ -25,7 +24,7 @@ To watch in a browser, run:
 python3 fh_main.py --drone-ip 172.19.10.1 --browser
 ```
 
-Open `http://127.0.0.1:8090/`. The browser mode uses FFmpeg to convert the
+Open `http://localhost:8090/`. The browser mode uses FFmpeg to convert the
 H.264 stream into MJPEG for the page. Use `--http-host 0.0.0.0` if the browser
 runs on another device on your local network.
 
