@@ -15,13 +15,13 @@ browser.
 Connect your computer to the drone's Wi-Fi, then:
 
 ```sh
-python3 fh_main.py --drone-ip 172.19.10.1
+python3 fh_main.py
 ```
 
 To watch in a browser, run:
 
 ```sh
-python3 fh_main.py --drone-ip 172.19.10.1 --browser
+python3 fh_main.py --browser
 ```
 
 Open `http://localhost:8090/`. The browser mode uses FFmpeg to convert the
