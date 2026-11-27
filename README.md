@@ -65,5 +65,10 @@ firmware-specific variations; if the login or preview command is rejected,
 capture the app's traffic for that firmware and compare it with the packet
 builder in `fh_protocol.py`.
 
+## AI Notice
+This project was largely reverse-engineered using Codex, from the Tercaso Fly SDK. The SDK
+used plenty of obfusication and such, so it was far too complicated for one person to decompile
+alone and rewrite a implementation of.
+
 ## License
 This project is licensed under the MIT License. See [LICENSE](LICENSE) for details.
