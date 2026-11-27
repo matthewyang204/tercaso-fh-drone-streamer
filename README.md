@@ -59,11 +59,7 @@ those intervals.
 
 The packet layout and stream parser were derived by decompiling
 `libFHDEV_Net.so` and `libFHExtraJni.so` with Ghidra. The previous ctypes/native
-SDK dependency has been removed. This is an initial protocol port and still
-needs a live FH drone session to validate the inferred command fields and
-firmware-specific variations; if the login or preview command is rejected,
-capture the app's traffic for that firmware and compare it with the packet
-builder in `fh_protocol.py`.
+SDK dependency has been removed.
 
 ## AI Notice
 This project was largely reverse-engineered using Codex, from the Tercaso Fly SDK. The SDK
